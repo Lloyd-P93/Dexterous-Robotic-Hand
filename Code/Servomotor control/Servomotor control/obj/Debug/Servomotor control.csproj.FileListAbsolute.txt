@@ -1,0 +1,15 @@
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\bin\Debug\Servomotor control.exe.config
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\bin\Debug\Servomotor control.exe
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\bin\Debug\Servomotor control.pdb
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor control.csprojResolveAssemblyReference.cache
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Properties.Resources.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor control.csproj.GenerateResource.Cache
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor control.exe
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor control.pdb
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Mainpage.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\bin\Debug\Tulpep.NotificationWindow.dll
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Servocontrol_third_page.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Servomotor_second_page.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Servomotor_forth_page.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Servomotor_fifth_page.resources
+C:\Users\100601005\Desktop\fourth year second\Capstone II\arduino code\Servomotor control\Servomotor control\obj\Debug\Servomotor_control.Servocontrol_sixth_oage.resources
