@@ -1,0 +1,11 @@
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\bin\Debug\UI.exe.config
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\bin\Debug\UI.exe
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\bin\Debug\UI.pdb
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\bin\Debug\UI.xml
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.vbprojResolveAssemblyReference.cache
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.Form1.resources
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.Resources.resources
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.vbproj.GenerateResource.Cache
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.exe
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.xml
+C:\Users\yuhao\Desktop\Capstone\UI\UI\UI\obj\Debug\UI.pdb
